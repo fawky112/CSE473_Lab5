@@ -1,0 +1,64 @@
+{
+  "seed": 42,
+  "epochs": 100,
+  "class_counts": {
+    "Red": 600,
+    "Blue": 600
+  },
+  "split_counts": {
+    "Train": {
+      "Red": 360,
+      "Blue": 360
+    },
+    "Validation": {
+      "Red": 120,
+      "Blue": 120
+    },
+    "Test": {
+      "Red": 120,
+      "Blue": 120
+    }
+  },
+  "models": {
+    "Linear logistic": {
+      "loss": "Cross-entropy",
+      "selected_epoch": 67,
+      "validation_loss": 0.13458984757161466,
+      "accuracy": {
+        "Train": 0.9388888888888889,
+        "Validation": 0.9208333333333333,
+        "Test": 0.9125
+      },
+      "test_confusion_matrix": [
+        [
+          114,
+          6
+        ],
+        [
+          15,
+          105
+        ]
+      ]
+    },
+    "MLNN": {
+      "loss": "Cross-entropy",
+      "selected_epoch": 100,
+      "validation_loss": 0.00010254188834010168,
+      "accuracy": {
+        "Train": 1.0,
+        "Validation": 1.0,
+        "Test": 1.0
+      },
+      "test_confusion_matrix": [
+        [
+          120,
+          0
+        ],
+        [
+          0,
+          120
+        ]
+      ]
+    }
+  }
+}
